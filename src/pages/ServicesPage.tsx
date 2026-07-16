@@ -1,54 +1,42 @@
-import { Building2, Hammer, Home, Briefcase, Truck, Paintbrush, Wrench, TreePine } from 'lucide-react'
+import { Building2, Home, Briefcase, Users, PenTool, Wrench } from 'lucide-react'
 
 export default function ServicesPage() {
   const services = [
     {
       icon: Home,
-      title: 'Residential Construction',
-      description: 'From custom dream homes to multi-family developments, we build residences that stand the test of time. Our team handles every phase from foundation to finish.',
-      features: ['Custom Home Building', 'Multi-Family Units', 'Townhomes & Condos', 'Luxury Estates'],
+      title: 'Real Estate Development',
+      description: 'We design and build high-quality residential, commercial, and mixed-use properties, ensuring modern standards for aesthetics, functionality, and sustainability.',
+      features: ['Residential Properties', 'Commercial Buildings', 'Mixed-Use Developments', 'Modern Design Standards'],
     },
     {
       icon: Building2,
-      title: 'Commercial Construction',
-      description: 'Office buildings, retail spaces, warehouses, and industrial facilities. We deliver commercial projects that meet your business needs and budget.',
-      features: ['Office Buildings', 'Retail Stores', 'Warehouses', 'Industrial Facilities'],
-    },
-    {
-      icon: Hammer,
-      title: 'Renovations & Remodeling',
-      description: 'Transform your existing space with expert renovations. We breathe new life into outdated structures with modern design and functionality.',
-      features: ['Full Home Renovations', 'Kitchen Remodels', 'Bathroom Upgrades', 'Basement Finishing'],
+      title: 'Construction Services',
+      description: 'Comprehensive construction services from planning and design to execution, ensuring on-time and on-budget delivery of projects.',
+      features: ['Project Planning', 'Design & Execution', 'On-Time Delivery', 'Budget Management'],
     },
     {
       icon: Briefcase,
-      title: 'Project Management',
-      description: 'Comprehensive oversight from planning to completion. We coordinate all trades, manage timelines, and ensure quality control throughout.',
-      features: ['Pre-Construction Planning', 'Schedule Management', 'Budget Control', 'Quality Assurance'],
-    },
-    {
-      icon: Truck,
       title: 'General Contracting',
-      description: 'As your general contractor, we manage all aspects of your construction project, coordinating subcontractors and ensuring seamless execution.',
-      features: ['Subcontractor Coordination', 'Permit Acquisition', 'Site Management', 'Final Inspections'],
+      description: 'Full-service general contracting with coordination of all trades, permit acquisition, and quality assurance throughout the project lifecycle.',
+      features: ['Subcontractor Coordination', 'Permit Acquisition', 'Site Management', 'Quality Control'],
     },
     {
-      icon: Paintbrush,
-      title: 'Interior Finishing',
-      description: 'Professional interior work including drywall, painting, flooring, and trim. We create beautiful, functional interior spaces.',
-      features: ['Drywall Installation', 'Interior Painting', 'Flooring Installation', 'Custom Millwork'],
+      icon: Users,
+      title: 'Facility Management',
+      description: 'Professional facility management services to maintain and optimize your properties for long-term value and operational efficiency.',
+      features: ['Property Maintenance', 'Operations Management', 'Preventive Care', 'Asset Optimization'],
+    },
+    {
+      icon: PenTool,
+      title: 'Consultancy Services',
+      description: 'Expert advisory services for construction and real estate projects, providing strategic guidance and technical expertise.',
+      features: ['Project Advisory', 'Technical Consulting', 'Feasibility Studies', 'Strategic Planning'],
     },
     {
       icon: Wrench,
-      title: 'Maintenance & Repairs',
-      description: 'Ongoing maintenance and repair services to keep your property in top condition. Quick response for urgent repairs.',
-      features: ['Structural Repairs', 'Water Damage Restoration', 'Routine Maintenance', 'Emergency Services'],
-    },
-    {
-      icon: TreePine,
-      title: 'Site Development',
-      description: 'Land clearing, grading, and site preparation. We prepare your land for construction with proper drainage and foundation readiness.',
-      features: ['Land Clearing', 'Grading & Excavation', 'Drainage Solutions', 'Utility Installation'],
+      title: 'General Contracts',
+      description: 'Versatile general contract services for diverse client needs, delivering value-driven solutions across multiple sectors.',
+      features: ['Multi-Sector Expertise', 'Custom Solutions', 'Value-Driven Service', 'Industry Standards'],
     },
   ]
 

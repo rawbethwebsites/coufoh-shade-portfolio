@@ -64,17 +64,18 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="hero">
         <div className="container hero-content">
-          <h1>Building Your Vision, One Project at a Time</h1>
+          <h1>Building the Future with Integrity and Innovation</h1>
           <p>
-            Coufoh Shade Construction delivers exceptional quality in residential 
-            and commercial projects. Trusted by hundreds of satisfied clients.
+            Coufoh Shade Limited is a premier company specializing in construction, 
+            real estate development, facility management, consultancy services, and 
+            general contracts. Committed to excellence, integrity, and sustainability.
           </p>
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
             <Link to="/contact" className="btn btn-primary btn-lg">
               Get a Free Quote
             </Link>
             <Link to="/projects" className="btn btn-secondary btn-lg" style={{ borderColor: '#fff', color: '#fff' }}>
-              View Our Work
+              View Our Projects
             </Link>
           </div>
         </div>
@@ -83,20 +84,20 @@ export default function HomePage() {
       {/* Stats Section */}
       <div className="stats">
         <div className="stat-item">
-          <span className="stat-number">25+</span>
+          <span className="stat-number">5+</span>
           <span className="stat-label">Years Experience</span>
         </div>
         <div className="stat-item">
-          <span className="stat-number">500+</span>
-          <span className="stat-label">Projects Completed</span>
-        </div>
-        <div className="stat-item">
           <span className="stat-number">100%</span>
-          <span className="stat-label">Client Satisfaction</span>
+          <span className="stat-label">Client Commitment</span>
         </div>
         <div className="stat-item">
-          <span className="stat-number">50+</span>
-          <span className="stat-label">Expert Team</span>
+          <span className="stat-number">6</span>
+          <span className="stat-label">Core Values</span>
+        </div>
+        <div className="stat-item">
+          <span className="stat-number">Nigeria</span>
+          <span className="stat-label">& Beyond</span>
         </div>
       </div>
 

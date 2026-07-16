@@ -1,28 +1,21 @@
-import { Users, Award, Shield, Heart, Clock, Target } from 'lucide-react'
+import { Award, Shield, Heart, Target, Users, Eye } from 'lucide-react'
 
 export default function AboutPage() {
-  const team = [
-    { name: 'David Coufoh', role: 'Founder & CEO', image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400' },
-    { name: 'Sarah Shade', role: 'Project Director', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400' },
-    { name: 'Michael Chen', role: 'Lead Architect', image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400' },
-    { name: 'Jennifer Lopez', role: 'Operations Manager', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400' },
-  ]
-
   const values = [
-    { icon: Shield, title: 'Integrity', description: 'Honest communication and transparent pricing on every project.' },
-    { icon: Award, title: 'Excellence', description: 'Uncompromising quality in materials and craftsmanship.' },
-    { icon: Clock, title: 'Reliability', description: 'On-time completion with minimal disruption to your life.' },
-    { icon: Target, title: 'Precision', description: 'Attention to detail in every aspect of construction.' },
-    { icon: Heart, title: 'Care', description: 'Treating your property as if it were our own.' },
-    { icon: Users, title: 'Partnership', description: 'Collaborative approach to achieve your vision.' },
+    { icon: Target, title: 'Quality', description: 'We deliver the highest standards in all our projects and services.', color: '#f59e0b' },
+    { icon: Shield, title: 'Integrity', description: 'Transparency, accountability, and ethical practices are the foundation of our work.', color: '#1e3a5f' },
+    { icon: Eye, title: 'Innovation', description: 'We adopt new solutions to enhance the value of our services.', color: '#0ea5e9' },
+    { icon: Users, title: 'Customer Focus', description: 'We listen to our clients, delivering tailored and efficient solutions.', color: '#8b5cf6' },
+    { icon: Heart, title: 'Sustainability', description: 'We prioritize environmentally responsible practices in all our operations.', color: '#22c55e' },
+    { icon: Award, title: 'Teamwork', description: 'Collaboration within our team and with clients drives our success.', color: '#ec4899' },
   ]
 
   return (
     <>
       <div className="page-header">
         <div className="container">
-          <h1>About Coufoh Shade</h1>
-          <p>Building trust and quality since 1999</p>
+          <h1>About Coufoh Shade Limited</h1>
+          <p>A multi-faceted company committed to excellence across Nigeria and beyond</p>
         </div>
       </div>
 
@@ -31,23 +24,22 @@ export default function AboutPage() {
         <div className="container">
           <div className="grid-2" style={{ alignItems: 'center' }}>
             <div>
-              <h2 style={{ marginBottom: '1.5rem' }}>Our Story</h2>
+              <h2 style={{ marginBottom: '1.5rem' }}>Who We Are</h2>
               <p style={{ marginBottom: '1rem' }}>
-                Coufoh Shade Construction was founded in 1999 with a simple mission: 
-                to deliver exceptional construction services with integrity and craftsmanship. 
-                What started as a small residential contracting business has grown into a 
-                full-service construction company serving both residential and commercial clients.
+                Coufoh Shade Limited is a multi-faceted company offering expertise in 
+                construction, real estate development, general contracting, facility 
+                management, and consultancy services.
               </p>
               <p style={{ marginBottom: '1rem' }}>
-                Over the past 25+ years, we've completed over 500 projects, ranging from 
-                custom homes and luxury renovations to large-scale commercial developments. 
-                Our reputation is built on delivering projects on time, within budget, and 
-                exceeding client expectations.
+                We are known for our commitment to delivering high-quality residential, 
+                commercial, and mixed-use projects while maintaining excellence in 
+                general contracting and offering advisory services.
               </p>
-              <p>
-                Today, Coufoh Shade employs a team of 50+ skilled professionals including 
-                architects, project managers, engineers, and craftspeople who share our 
-                commitment to quality and client satisfaction.
+              <p style={{ marginBottom: '1rem' }}>
+                Our focus on innovation, integrity, and sustainability ensures that we 
+                meet client needs with tailored solutions. Our experienced team has 
+                extensive knowledge of the industry, and we are dedicated to being a 
+                trusted name in these fields across Nigeria and beyond.
               </p>
             </div>
             <div>
@@ -61,37 +53,52 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Stats */}
-      <div className="stats">
-        <div className="stat-item">
-          <span className="stat-number">25+</span>
-          <span className="stat-label">Years in Business</span>
-        </div>
-        <div className="stat-item">
-          <span className="stat-number">500+</span>
-          <span className="stat-label">Projects Completed</span>
-        </div>
-        <div className="stat-item">
-          <span className="stat-number">50+</span>
-          <span className="stat-label">Team Members</span>
-        </div>
-        <div className="stat-item">
-          <span className="stat-number">100%</span>
-          <span className="stat-label">Satisfaction Rate</span>
-        </div>
-      </div>
-
-      {/* Values */}
+      {/* Vision & Mission */}
       <section className="section section-alt">
         <div className="container">
+          <div className="grid-2" style={{ gap: '3rem' }}>
+            <div className="card" style={{ padding: '2.5rem', background: 'linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)', color: '#fff' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1.5rem' }}>
+                <div style={{ width: '64px', height: '64px', background: 'rgba(255,255,255,0.2)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <Eye size={32} />
+                </div>
+                <h2 style={{ color: '#fff', fontSize: '1.75rem' }}>Vision</h2>
+              </div>
+              <p style={{ color: 'rgba(255,255,255,0.9)', fontSize: '1.125rem', lineHeight: '1.7' }}>
+                To be a leading multi-disciplinary company, recognized for excellence, 
+                innovation, and sustainability in construction, real estate, general 
+                contracting, and consultancy services both in Nigeria and internationally.
+              </p>
+            </div>
+
+            <div className="card" style={{ padding: '2.5rem', background: 'linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-dark) 100%)', color: '#000' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1.5rem' }}>
+                <div style={{ width: '64px', height: '64px', background: 'rgba(0,0,0,0.1)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <Target size={32} />
+                </div>
+                <h2 style={{ color: '#000', fontSize: '1.75rem' }}>Mission</h2>
+              </div>
+              <p style={{ color: 'rgba(0,0,0,0.9)', fontSize: '1.125rem', lineHeight: '1.7' }}>
+                To provide world-class construction services, real estate development, 
+                general contracting, and expert consultancy solutions that enhance the 
+                living and working environments of our clients.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Core Values */}
+      <section className="section">
+        <div className="container">
           <div className="section-header">
-            <h2>Our Values</h2>
+            <h2>Our Core Values</h2>
             <p>The principles that guide everything we do</p>
           </div>
           <div className="grid-3">
             {values.map((value, index) => (
               <div key={index} className="card service-card">
-                <div className="service-icon">
+                <div className="service-icon" style={{ background: value.color, color: '#fff' }}>
                   <value.icon size={32} />
                 </div>
                 <h3>{value.title}</h3>
@@ -102,62 +109,34 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Team */}
-      <section className="section">
-        <div className="container">
-          <div className="section-header">
-            <h2>Meet Our Leadership</h2>
-            <p>Experienced professionals dedicated to your success</p>
-          </div>
-          <div className="grid-4">
-            {team.map((member, index) => (
-              <div key={index} className="card" style={{ textAlign: 'center' }}>
-                <img 
-                  src={member.image} 
-                  alt={member.name}
-                  style={{ width: '100%', aspectRatio: '1', objectFit: 'cover', borderRadius: '8px 8px 0 0' }}
-                />
-                <div style={{ padding: '1.5rem' }}>
-                  <h3 style={{ fontSize: '1.125rem', marginBottom: '0.25rem' }}>{member.name}</h3>
-                  <p style={{ color: 'var(--color-accent)', fontWeight: '500', fontSize: '0.9rem' }}>{member.role}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Certifications */}
+      {/* Leadership */}
       <section className="section section-alt">
         <div className="container">
           <div className="section-header">
-            <h2>Certifications & Licenses</h2>
-            <p>Fully licensed, bonded, and insured for your protection</p>
+            <h2>Leadership</h2>
+            <p>Experienced leadership driving innovation and excellence</p>
           </div>
-          <div className="trust-badges">
-            <div className="trust-badge">
-              <div className="trust-badge-icon">
-                <Award size={40} />
+          <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+            <div className="card" style={{ display: 'grid', gridTemplateColumns: '300px 1fr', gap: '2rem', alignItems: 'center', padding: '2rem' }}>
+              <img 
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400" 
+                alt="Usifoh Courage"
+                style={{ width: '100%', aspectRatio: '1', objectFit: 'cover', borderRadius: '8px' }}
+              />
+              <div>
+                <h3 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>Usifoh Courage</h3>
+                <p style={{ color: 'var(--color-accent)', fontWeight: '600', marginBottom: '1.5rem' }}>Managing Director/CEO</p>
+                <p style={{ marginBottom: '1rem' }}>
+                  With over 5 years of experience in construction, real estate development, 
+                  general contracting, facility management, and consultancy, Usifoh Courage 
+                  has developed significant expertise across multiple sectors.
+                </p>
+                <p>
+                  His vision for establishing Coufoh Shade Limited was to create a company 
+                  that stands for innovation, sustainability, and excellence in everything 
+                  from real estate to contracting and advisory services.
+                </p>
               </div>
-              <span className="trust-badge-label">Licensed Contractor</span>
-            </div>
-            <div className="trust-badge">
-              <div className="trust-badge-icon">
-                <Shield size={40} />
-              </div>
-              <span className="trust-badge-label">Fully Insured</span>
-            </div>
-            <div className="trust-badge">
-              <div className="trust-badge-icon">
-                <Users size={40} />
-              </div>
-              <span className="trust-badge-label">BBB Accredited</span>
-            </div>
-            <div className="trust-badge">
-              <div className="trust-badge-icon">
-                <Heart size={40} />
-              </div>
-              <span className="trust-badge-label">Safety Certified</span>
             </div>
           </div>
         </div>

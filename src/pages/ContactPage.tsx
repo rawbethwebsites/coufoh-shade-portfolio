@@ -286,7 +286,7 @@ export default function ContactPage() {
             maxWidth: '800px',
             margin: '0 auto'
           }}>
-            {['Beverly Hills', 'San Francisco', 'Oakland', 'San Jose', 'Palo Alto', 'Berkeley', 'Fremont', 'Malibu', 'Stockton', 'Sacramento'].map((area) => (
+            {['Lagos', 'Abuja', 'Port Harcourt', 'Kano', 'Ibadan', 'Benin City', 'Kaduna', 'Enugu'].map((area) => (
               <span 
                 key={area}
                 style={{

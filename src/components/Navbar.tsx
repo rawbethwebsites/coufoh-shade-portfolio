@@ -18,7 +18,7 @@ export default function Navbar() {
     <nav className="navbar">
       <div className="container navbar-content">
         <Link to="/" className="navbar-brand">
-          COUFOH SHADE
+          COUFOH SHADE LIMITED
         </Link>
         
         <button 

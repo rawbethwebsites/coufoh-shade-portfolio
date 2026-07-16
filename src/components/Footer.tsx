@@ -7,10 +7,9 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <h3>COUFOH SHADE</h3>
+            <h3>COUFOH SHADE LIMITED</h3>
             <p>
-              Building dreams with precision and integrity. 
-              Your trusted partner in residential and commercial construction.
+              "Building the Future with Integrity and Innovation"
             </p>
             <div style={{ display: 'flex', gap: '1rem' }}>
               <a href="#" aria-label="Website">
@@ -46,7 +45,7 @@ export default function Footer() {
             <ul>
               <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
                 <Phone size={16} />
-                <span>(555) 123-4567</span>
+                <span>+234 XXX XXX XXXX</span>
               </li>
               <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
                 <Mail size={16} />
@@ -54,7 +53,7 @@ export default function Footer() {
               </li>
               <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
                 <MapPin size={16} style={{ marginTop: '0.25rem' }} />
-                <span>123 Construction Ave<br />Building City, ST 12345</span>
+                <span>Nigeria<br />(Serving clients across Nigeria and beyond)</span>
               </li>
             </ul>
           </div>
