@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { Filter } from 'lucide-react'
 
 export default function ProjectsPage() {
   const [filter, setFilter] = useState('All')
